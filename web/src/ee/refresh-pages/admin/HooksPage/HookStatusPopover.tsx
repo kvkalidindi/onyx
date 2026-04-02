@@ -132,9 +132,14 @@ export default function HookStatusPopover({
             )}
           >
             <Text font="main-ui-action" color="text-03">
-              Connected
+              {hook.is_reachable === false ? "Connection Lost" : "Connected"}
             </Text>
-            {hasRecentErrors ? (
+            {hook.is_reachable === false ? (
+              <SvgXOctagon
+                size={16}
+                className="text-status-error-05 shrink-0"
+              />
+            ) : hasRecentErrors ? (
               <SvgAlertTriangle
                 size={16}
                 className="text-status-warning-05 shrink-0"
