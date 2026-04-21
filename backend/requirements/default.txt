@@ -461,7 +461,7 @@ lazy-imports==1.0.1
     # via onyx
 legacy-cgi==2.6.4 ; python_full_version >= '3.13'
     # via ddtrace
-litellm==1.81.6
+litellm==1.83.0
     # via onyx
 locket==1.0.0
     # via
@@ -786,7 +786,7 @@ python-dateutil==2.8.2
     #   pandas
 python-docx==1.1.2
     # via onyx
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via
     #   braintrust
     #   fastmcp
